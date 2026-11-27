@@ -1,1 +1,1 @@
-# Wojciech_Kutkiewicz_mini-portal
+# miniportal
